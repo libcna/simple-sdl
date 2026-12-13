@@ -20,9 +20,18 @@ namespace sdl
     Subsystem::Subsystem(SDL& sdl, SubsystemType st_) : st{st_}, sdl{&sdl}
     {
         std::cout << "Starting subsystem " << to_string(st) << "\n";
-        if (SDL_Init(static_cast<unsigned>(st))) {
-        std::cout << "Enabling succeeded: " << to_string(st) << "\n";
-        } else
+        if (sdl.is_subsystem_enabled(st))
+        {
+            using std::literals::operator ""s;
+
+            throw SDLException("Subsystem is already started"s + to_string(st));
+
+        }
+        if (SDL_Init(static_cast<unsigned>(st)))
+        {
+            std::cout << "Starting succeeded: " << to_string(st) << "\n";
+        }
+        else
         {
             using std::literals::operator ""s;
             throw SDLException("SDL_Init failed for subsystem "s + to_string(st), SDLError::SDL_INIT_FAILED);
@@ -39,5 +48,4 @@ namespace sdl
     }
 
     typedef Uint32 SDL_InitFlags;
-
 }

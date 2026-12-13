@@ -16,6 +16,11 @@ add_library(simple-sdl
         src/sdl/Subsystem.cpp
         src/sdl/SubsystemType.cpp
         include/sdl/SDLError.hpp
+        include/sdl/GlAttribute.hpp
+        src/sdl/GlAttribute.cpp
+        src/sdl/GlAttribute.cpp
+        include/sdl/WindowFlag.hpp
+        src/sdl/Window.cpp
 )
 
 include_directories(include)

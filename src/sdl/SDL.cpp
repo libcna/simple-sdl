@@ -8,6 +8,8 @@
 
 #include <iostream>
 
+#include "sdl/SDLException.hpp"
+
 namespace sdl
 {
     bool SDL::initialized=false;
@@ -53,7 +55,12 @@ namespace sdl
 
     SDL::SDL()
     {
-        std::cout << "SDL started.\n";
+        if (initialized)
+        {
+            throw SDLException("SDL was already initialized");
+        }
+        initialized = true;
+        std::cout << "SDL was started.\n";
     }
 
 
@@ -61,6 +68,7 @@ namespace sdl
     {
         if (!subsystems.empty())
             SDL_Quit();
-        std::cout << "SDL stopped.\n";
+        initialized = false;
+        std::cout << "SDL was stopped.\n";
     }
 }
