@@ -1,8 +1,21 @@
-//
-// Created by robertvokac on 12/13/26.
-//
+#pragma once
+#include "SubsystemType.hpp"
 
-#ifndef SIMPLE_SDL_SUBSYSTEM_HPP
-#define SIMPLE_SDL_SUBSYSTEM_HPP
+namespace sdl
+{
+    class SDL;
 
-#endif //SIMPLE_SDL_SUBSYSTEM_HPP
+    class Subsystem
+    {
+        SubsystemType st;
+        SDL* sdl;
+        static unsigned to_sdl_flag(SubsystemType st);
+    public:
+        Subsystem(SDL& sdl, SubsystemType st_);
+        Subsystem(const Subsystem&) = delete;
+        Subsystem(Subsystem&&) = delete;
+        Subsystem& operator=(const Subsystem&) = delete;
+        Subsystem& operator=(Subsystem&&) = delete;
+        ~Subsystem();
+    };
+}

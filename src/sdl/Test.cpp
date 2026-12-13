@@ -1,3 +1,5 @@
-//
-// Created by robertvokac on 12/13/26.
-//
+#include "sdl/Test.hpp"
+
+sdl::Test::Test() : a{0}
+{
+}

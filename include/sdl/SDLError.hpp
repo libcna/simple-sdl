@@ -1,8 +1,13 @@
-//
-// Created by robertvokac on 12/13/26.
-//
+#pragma once
 
-#ifndef SIMPLE_SDL_SDLERROR_HPP
-#define SIMPLE_SDL_SDLERROR_HPP
-
-#endif //SIMPLE_SDL_SDLERROR_HPP
+namespace sdl
+{
+    enum class SDLError
+    {
+        NONE = 0,
+        SDL_INIT_FAILED = 1,
+        SETTING_ATTRIBUTES_FAILED = 2,
+        SDL_CREATE_WINDOW_FAILED = 3,
+        SDL_CREATE_GLCONTEXT_FAILED = 4,
+    };
+}
