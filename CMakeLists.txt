@@ -16,11 +16,17 @@ add_library(simple-sdl
         src/sdl/Subsystem.cpp
         src/sdl/SubsystemType.cpp
         include/sdl/SDLError.hpp
-        include/sdl/GlAttribute.hpp
-        src/sdl/GlAttribute.cpp
-        src/sdl/GlAttribute.cpp
+        include/sdl/GLAttribute.hpp
+        src/sdl/GLAttribute.cpp
+        src/sdl/GLAttribute.cpp
         include/sdl/WindowFlag.hpp
         src/sdl/Window.cpp
+        include/sdl/GLContext.hpp
+        include/sdl/WindowSize.h
+        include/sdl/GLUtils.hpp
+        src/sdl/GLUtils.cpp
+        include/sdl/GLContext.hpp
+        src/sdl/GLContext.cpp
 )
 
 include_directories(include)

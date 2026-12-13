@@ -33,4 +33,11 @@ namespace sdl
             handle = nullptr;
         }
     }
+
+    WindowSize Window::get_window_size()
+    {
+        WindowSize result;
+        SDL_GetWindowSizeInPixels(static_cast<SDL_Window*>(handle), &result.width, &result.height);
+        return result;
+    }
 }

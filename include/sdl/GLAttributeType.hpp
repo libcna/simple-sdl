@@ -4,7 +4,7 @@
 
 namespace sdl
 {
-    enum class GlAttributeType
+    enum class GLAttributeType
     {
         ProfileMask= SDL_GL_CONTEXT_PROFILE_MASK,
         ContextMajorVersion=SDL_GL_CONTEXT_MAJOR_VERSION,

@@ -1,6 +1,7 @@
 #pragma once
 #include "SubsystemType.hpp"
 #include "WindowFlag.hpp"
+#include "WindowSize.h"
 
 namespace sdl
 {
@@ -15,10 +16,12 @@ namespace sdl
         Window& operator=(const Window&) = delete;
         Window& operator=(Window&&) = delete;
         ~Window();
-        // deprecated
+        WindowSize get_window_size();
+
         [[nodiscard]] void* get_handle() const
         {
             return handle;
         }
+        friend class GLContext;
     };
 }
