@@ -1,11 +1,14 @@
 #pragma once
 
-#include "WindowFlag.hpp"
+#include "../WindowFlag.hpp"
 
 namespace sdl
 {
     class Window;
+}
 
+namespace sdl::gl
+{
     class GLContext
     {
         SDL_GLContext handle;

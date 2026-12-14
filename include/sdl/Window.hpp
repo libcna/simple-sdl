@@ -10,7 +10,7 @@ namespace sdl
         SDL_Window* handle;
 
     public:
-        Window(std::string title, int width, int height, std::initializer_list<WindowFlag> flags);
+        Window(std::string& title, int width, int height, std::initializer_list<WindowFlag> flags);
         Window(const Window&) = delete;
         Window(Window&&) = delete;
         Window& operator=(const Window&) = delete;

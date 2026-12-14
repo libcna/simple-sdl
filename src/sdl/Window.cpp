@@ -6,7 +6,7 @@
 
 namespace sdl
 {
-    Window::Window(std::string title, int width, int height, std::initializer_list<WindowFlag> flags)
+    Window::Window(std::string& title, int width, int height, std::initializer_list<WindowFlag> flags)
     {
         Uint64 f = 0;
         for (auto e: flags)

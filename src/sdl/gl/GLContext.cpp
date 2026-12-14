@@ -1,4 +1,4 @@
-#include "sdl/GLContext.hpp"
+#include "sdl/gl/GLContext.hpp"
 
 #include "sdl/Window.hpp"
 
@@ -7,7 +7,7 @@
 #include "sdl/SDLException.hpp"
 #include "sdl/Window.hpp"
 
-namespace sdl
+namespace sdl::gl
 {
     GLContext::GLContext(Window& window)
     {

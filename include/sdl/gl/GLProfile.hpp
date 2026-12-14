@@ -2,7 +2,7 @@
 #include <string>
 #include <SDL3/SDL_init.h>
 
-namespace sdl
+namespace sdl::gl
 {
     enum class GlProfile
     {

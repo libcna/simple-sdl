@@ -1,6 +1,6 @@
-#include "sdl/GLAttribute.hpp"
+#include "sdl/gl/GLAttribute.hpp"
 
-namespace sdl
+namespace sdl::gl
 {
     GLAttribute::GLAttribute(GLAttributeType t, int value) :
         type{t}, value{value}

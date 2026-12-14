@@ -2,7 +2,7 @@
 #include "GLAttributeType.hpp"
 #include "GLProfile.hpp"
 
-namespace sdl
+namespace sdl::gl
 {
     class GLAttribute
     {
@@ -16,5 +16,7 @@ namespace sdl
         {
 
         }
+        GLAttributeType get_type() {return type;}
+        int get_value() {return value;}
     };
 }
