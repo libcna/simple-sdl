@@ -41,7 +41,7 @@ namespace sdl
     SubsystemResult SDL::find_subsystem(SubsystemType st)
     {
         auto it = subsystems.begin();
-        bool found = false;
+
         while (it != subsystems.end())
         {
             if (*it == st)

@@ -1,4 +1,3 @@
-#pragma once
 #include <string>
 #include <SDL3/SDL_init.h>
 

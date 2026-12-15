@@ -1,4 +1,4 @@
-#pragma once
+
 #include <memory>
 #include "sdl/events/Event.hpp"
 #include "sdl/events/EventUtils.hpp"
