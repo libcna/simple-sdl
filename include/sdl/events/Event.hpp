@@ -27,10 +27,13 @@ namespace sdl::events
 
         [[nodiscard]] KeyCode get_key_code() const
         {
-            if (sdl_event.key.key == SDLK_ESCAPE)
-            {
-                return KeyCode::Escape;
-            }
+            if (sdl_event.key.key == SDLK_ESCAPE)return KeyCode::Escape;
+            if (sdl_event.key.key == SDLK_LEFT)return KeyCode::Left;
+            if (sdl_event.key.key == SDLK_RIGHT)return KeyCode::Right;
+            if (sdl_event.key.key == SDLK_UP)return KeyCode::Up;
+            if (sdl_event.key.key == SDLK_DOWN)return KeyCode::Down;
+            if (sdl_event.key.key == SDLK_TAB)return KeyCode::Tab;
+
             return KeyCode::Unknown;
         }
         friend class EventUtils;
