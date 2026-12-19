@@ -33,6 +33,8 @@ namespace sdl::events
             if (sdl_event.key.key == SDLK_UP)return KeyCode::Up;
             if (sdl_event.key.key == SDLK_DOWN)return KeyCode::Down;
             if (sdl_event.key.key == SDLK_TAB)return KeyCode::Tab;
+            if (sdl_event.key.key == SDLK_KP_PLUS)return KeyCode::KPPlus;
+            if (sdl_event.key.key == SDLK_KP_MINUS)return KeyCode::KPMinus;
 
             return KeyCode::Unknown;
         }
